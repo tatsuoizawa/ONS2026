@@ -13,10 +13,10 @@ In this workshop exercise, we will use a Jupyter notebook (which will be provide
 
 Follow these steps to test body-point tracking on a local machine:
 
-1. **Download the test video:** [Zebrafish20250204_0944-pc2_xy_30s-330s.mp4](https://www.dropbox.com/scl/fi/6fa2z4han52kcv5wamjqe/Zebrafish20250204_0944-pc2_xy_30s-330s.mp4?rlkey=v4i5fp3bvy12pq82lk8wkezv6&st=apw8zhrw&dl=1) (5-minute trimmed `xy` clip).
+1. **Download the test video:** [Zebrafish20250204_0944-pc2_xy_30s-330s.mp4](https://www.dropbox.com/scl/fi/6fa2z4han52kcv5wamjqe/Zebrafish20250204_0944-pc2_xy_30s-330s.mp4?rlkey=v4i5fp3bvy12pq82lk8wkezv6&st=apw8zhrw&dl=1) (5-minute trimmed `xy` video).
    - *Source dataset:* `source_videos_Zebrafish20250204_0944.zip` on [Zenodo](https://doi.org/10.5281/zenodo.18569873).
 
-2. **Install and Launch SLEAP:** Complete the setup steps in the [SLEAP Installation Documentation](https://docs.sleap.ai/latest/installation/#1-install-uv) for your operating system (**Windows**, **macOS**, or **Linux**).
+2. **Install and launch SLEAP:** Complete the setup steps in the [SLEAP Installation Documentation](https://docs.sleap.ai/latest/installation/#1-install-uv) for your operating system (**Windows**, **macOS**, or **Linux**).
 
 ---
 
