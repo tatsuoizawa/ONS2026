@@ -122,7 +122,7 @@ If you prefer not to install anything locally, you are welcome to try Binder (ht
 
 ## Acknowledgements
 
-Thanks: Mariia Pavelchenko and Luis Carretero
+Thanks: Mariia Pavelchenko, Luis Carretero, DNC2026 participants, Irina Korshok, and Gautam Sridhar
 
 ## Contact
 
