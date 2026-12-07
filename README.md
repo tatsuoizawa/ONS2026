@@ -9,6 +9,15 @@ In this workshop exercise, we will use a Jupyter notebook (which will be provide
 
 ---
 
+## Local Body-Point Tracking Setup (for anyone interested)
+
+Follow these steps to test body-point tracking on a local machine:
+
+1. **Download the test video:** Locate the 5-minute trimmed top-view (`xy`) video inside the `tracks_wt` folder (This sample video is from from `source_videos_Zebrafish20250204_0944.zip`, available at [Zenodo](https://doi.org/10.5281/zenodo.18569873)).
+2. **Install and Launch SLEAP:** Complete the setup steps in the [SLEAP Installation Documentation](https://docs.sleap.ai/latest/installation/#1-install-uv) for your operating system (**Windows**, **macOS**, or **Linux**).
+
+---
+
 ## Installation & Local Setup
 
 ## Prerequisites: Install Miniconda & Setup Jupyter
