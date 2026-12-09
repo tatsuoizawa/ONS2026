@@ -5,7 +5,7 @@ Welcome to the **Zebrafish Social Behavior Tutorial** repository. This tutorial 
 ---
 
 ## Overview
-In this workshop exercise, we will use two Jupyter notebooks: first, 2fish_visualization.ipynb to visualize the 3D trajectories of two swimming adult zebrafish, and second, 2fish_analysis.ipynb to interact with the data and extract interpretable behavioral insights. Both notebooks are located in this repository, and sample tracking data is available in the wt_tracked folder.
+In this workshop exercise, we will use two Jupyter notebooks: first, 2fish_visualization.ipynb to visualize the 3D trajectories of two swimming adult zebrafish, and second, 2fish_analysis.ipynb to interact with the data and extract interpretable behavioral insights. Both notebooks are located in this repository, and sample trajectory data is available in the wt_tracked folder.
 
 ---
 
